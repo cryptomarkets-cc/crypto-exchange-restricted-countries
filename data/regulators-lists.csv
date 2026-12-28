@@ -1,0 +1,84 @@
+country,regulator,exchange,company,since,home_state,list
+European Economic Area,ESMA,Bitpanda,Bitpanda GmbH,2025-04-09,Austria,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Bybit,Bybit EU GmbH,2025-05-28,Austria,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,KuCoin,KuCoin EU Exchange GmbH,2025-11-27,Austria,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,WhiteBIT,WB-Shields Innovations GmbH,2026-06-18,Austria,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,BingX,MEGE zweite GmbH,2026-10-13,Austria,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Bitget,Bitget EU GmbH,2026-12-18,Austria,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Bitpanda,Bitpanda Asset Management GmbH,2025-01-24,Germany,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Kraken,Payward Global Solutions Limited,2025-06-25,Ireland,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Kraken,Payward Europe Solutions Limited,2025-06-25,Ireland,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Robinhood,"Robinhood Europe, UAB",2025-05-29,Lithuania,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Bitstamp,Bitstamp Europe S.A.,2025-05-15,Luxembourg,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Coinbase,Coinbase Luxembourg S.A.,2025-06-20,Luxembourg,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,OKX,OKX Europe Limited,2025-01-27,Malta,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Bitpanda,BP23 CA Limited,2025-01-27,Malta,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Crypto.com,Foris DAX MT Limited,2025-01-27,Malta,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Gemini,Gemini Intergalactic EU Ltd,2025-08-21,Malta,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Gate,Gate Technology Limited,2025-09-29,Malta,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+European Economic Area,ESMA,Bitvavo,Bitvavo B.V.,2025-06-26,Netherlands,https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+United Kingdom,FCA,Robinhood,Robinhood U.K. Ltd,2026-07-31,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Gemini,"Gemini Payments UK, LTD",2020-08-19,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Gemini,"GEMINI INTERGALACTIC UK, LTD",2020-08-19,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Bitpanda,BITPANDA BROKER UK LTD,2021-10-11,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Kraken,PAYWARD LTD.,2021-11-23,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Kraken,Crypto Facilities Ltd,2021-11-17,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Crypto.com,FORIS DAX UK LIMITED,2022-08-16,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Bitstamp,Bitstamp UK Limited,2023-06-13,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,Coinbase,CB Payments Ltd,2025-02-03,,https://register.fca.org.uk/s/search?predefined=CA
+United Kingdom,FCA,CEX.IO,CEX.IO Markets UK LTD,2026-03-11,,https://register.fca.org.uk/s/search?predefined=CA
+United States,NYDFS,Coinbase,"Coinbase, Inc.",2017-01,,https://www.dfs.ny.gov/virtual_currency_businesses
+United States,NYDFS,Coinbase,"Coinbase Custody Trust Company, LLC",2018-10,,https://www.dfs.ny.gov/virtual_currency_businesses
+United States,NYDFS,Gemini,"Gemini Trust Company, LLC",2015-10,,https://www.dfs.ny.gov/virtual_currency_businesses
+United States,NYDFS,Bitstamp,"Bitstamp USA, Inc.",2019-04,,https://www.dfs.ny.gov/virtual_currency_businesses
+United States,NYDFS,Robinhood,"Robinhood Crypto, LLC",2019-01,,https://www.dfs.ny.gov/virtual_currency_businesses
+Canada,CSA,Coinbase,Coinbase Canada Inc.,2024-04-03,,https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/crypto-platforms-authorized-to-do-business-with-canadians/
+Canada,CSA,Crypto.com,Foris DAX CAN ULC,2025-05-08,,https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/crypto-platforms-authorized-to-do-business-with-canadians/
+Canada,CSA,Kraken,Payward Canada Inc.,2025-04-01,,https://www.securities-administrators.ca/crypto-platforms-regulation-and-enforcement-actions/crypto-platforms-authorized-to-do-business-with-canadians/
+Japan,FSA,Binance,Binance Japan Inc.,2022-10-14,,https://www.fsa.go.jp/en/regulated/licensed/en_kasoutuka.xlsx
+Japan,FSA,Coinbase,"Coinbase Co., Ltd.",2021-06-18,,https://www.fsa.go.jp/en/regulated/licensed/en_kasoutuka.xlsx
+Japan,FSA,OKX,OKCoin Japan K.K.,2020-03-30,,https://www.fsa.go.jp/en/regulated/licensed/en_kasoutuka.xlsx
+Japan,FSA,Gate,"Gate Japan Co., Ltd.",2019-11-27,,https://www.fsa.go.jp/en/regulated/licensed/en_kasoutuka.xlsx
+Japan,FSA,HashKey Global,"HashKey Japan Co., Ltd.",2021-06-18,,https://www.fsa.go.jp/en/regulated/licensed/en_kasoutuka.xlsx
+Hong Kong,SFC,HashKey Global,Hash Blockchain Limited,2022-11-09,,https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms
+Singapore,MAS,Coinbase,COINBASE SINGAPORE PTE. LTD.,,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+Singapore,MAS,Crypto.com,FORIS DAX ASIA PTE. LTD.,,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+Singapore,MAS,Gemini,"GEMINI DIGITAL PAYMENTS SINGAPORE, PTE. LTD.",,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+Singapore,MAS,OKX,OKX SG PTE. LTD.,,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+Singapore,MAS,Bitstamp,BITSTAMP ASIA PTE. LTD.,,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+Singapore,MAS,Upbit,UPBIT SINGAPORE PTE. LTD.,,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+Singapore,MAS,HashKey Global,Hashkey Technology Services Pte. Ltd.,,,https://eservices.mas.gov.sg/fid/institution/print?sector=Payments&category=Major%20Payment%20Institution&activity=Digital%20Payment%20Token%20Service
+United Arab Emirates,VARA,Bitget,BTGT MENA FZE (Bitget),2026-12-16,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,WhiteBIT,WB Fintech Development FZE (WhiteBIT),2026-12-09,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Bybit,Bybit Fintech FZE (Bybit),2026-10-20,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Kraken,Payward FZCO,2026-10-06,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Gate,Gate Technology FZE,2025-04-25,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Bitpanda,Bitpanda Custody MENA FZCO,2025-04-25,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Bitpanda,Bitpanda Broker MENA FZCO,2025-03-19,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,HashKey Global,Hashkey MENA FZE (HashKey),2025-04-14,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,OKX,OKX Middle East Fintech FZE,2024-09-17,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Binance,Binance FZE,2024-04-15,,https://www.vara.ae/en/licenses-and-register/public-register/
+United Arab Emirates,VARA,Crypto.com,Foris DAX Middle East FZE (Crypto.com),2024-04-03,,https://www.vara.ae/en/licenses-and-register/public-register/
+India,FIU-IND,KuCoin,Peken Global Limited,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf
+India,FIU-IND,Binance,Nest Services Limited (Earlier Binance International Limited),,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf
+India,FIU-IND,Bybit,Bybit Fintech Limited,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf
+India,FIU-IND,Coinbase,Coinbase India Private Limited,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf
+India,FIU-IND,WazirX,Zanmai Labs PVT LTD,,,https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf
+South Korea,KoFIU,Upbit,두나무 주식회사 (Dunamu),,,https://www.kofiu.go.kr/cmn/board/selectBoardDetail.do?ntcnYardOrdrNo=194&seCd=0007
+South Korea,KoFIU,Bithumb,주식회사 빗썸코리아,,,https://www.kofiu.go.kr/cmn/board/selectBoardDetail.do?ntcnYardOrdrNo=194&seCd=0007
+South Korea,KoFIU,GOPAX,주식회사 스트리미 (Streami),,,https://www.kofiu.go.kr/cmn/board/selectBoardDetail.do?ntcnYardOrdrNo=194&seCd=0007
+South Korea,KoFIU,Crypto.com,주식회사 포리스닥스코리아리미티드 (Foris DAX Korea),,,https://www.kofiu.go.kr/cmn/board/selectBoardDetail.do?ntcnYardOrdrNo=194&seCd=0007
+Philippines,BSP,Coins.ph,Betur Inc.,,,https://www.bsp.gov.ph/Lists/Directories/Attachments/19/VASP.pdf
+Thailand,SEC,Binance,บริษัท กัลฟ์ ไบแนนซ์ จำกัด (Gulf Binance),,,https://market.sec.or.th/LicenseCheck/views/DABusiness?exchange=en
+Thailand,SEC,Upbit,บริษัท อัพบิต เอ็กซ์เชนจ์ (ประเทศไทย) จำกัด,,,https://market.sec.or.th/LicenseCheck/views/DABusiness?exchange=en
+Indonesia,OJK,Tokocrypto,PT Aset Digital Berkat,2025-02-01,,https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx
+Indonesia,OJK,Upbit,PT Upbit Exchange Indonesia,2025-03-17,,https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx
+Turkey,SPK,Binance,Binance Turkey Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+Turkey,SPK,Bybit,Bybit Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+Turkey,SPK,Gate,Gate Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+Turkey,SPK,KuCoin,Kucoın TR Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+Turkey,SPK,MEXC,Mexc Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+Turkey,SPK,OKX,OKX TR Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+Turkey,SPK,WhiteBIT,Whitebit Kripto Varlık Alım Satım Platformu AŞ,,,https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi
+South Africa,FSCA,Bybit,BYBIT SA (PTY) LTD,,,https://www.fsca.co.za/_api/cr3ad_regulatoryframes(d295cb5f-75f4-f111-84e9-7c1e523507c3)/cr3ad_document/$value
+South Africa,FSCA,VALR,VALR (PTY) LTD,,,https://www.fsca.co.za/_api/cr3ad_regulatoryframes(d295cb5f-75f4-f111-84e9-7c1e523507c3)/cr3ad_document/$value
