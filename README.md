@@ -64,6 +64,7 @@ These serve a few countries only: Upbit (South Korea); Bithumb (South Korea); GO
 | [Malaysia](https://cryptomarkets.cc/exchanges/countries/malaysia) | 8 | OKX, Bitget, MEXC, KuCoin, Gate, Bitunix, WOO X, Bybit EU |  |
 | [Japan](https://cryptomarkets.cc/exchanges/countries/japan) | 7 | OKX, Bitget, Gate, Kraken, LBank, CEX.IO | Bybit |
 | [Kazakhstan](https://cryptomarkets.cc/exchanges/countries/kazakhstan) | 7 | Bitget, MEXC, KuCoin, DigiFinex, LBank, VALR | XT.COM |
+| [Uzbekistan](https://cryptomarkets.cc/exchanges/countries/uzbekistan) | 5 | Bybit, OKX, KuCoin, Gate, Bybit EU |  |
 | [Bangladesh](https://cryptomarkets.cc/exchanges/countries/bangladesh) | 4 | Crypto.com, LBank, Coins.ph, HashKey Global |  |
 | [Nepal](https://cryptomarkets.cc/exchanges/countries/nepal) | 4 | OKX, Crypto.com, Coins.ph, HashKey Global |  |
 | [Pakistan](https://cryptomarkets.cc/exchanges/countries/pakistan) | 3 | Gate, LBank, HashKey Global |  |
@@ -72,7 +73,6 @@ These serve a few countries only: Upbit (South Korea); Bithumb (South Korea); GO
 | [Ukraine](https://cryptomarkets.cc/exchanges/countries/ukraine) | 2 | HashKey Global, VALR |  |
 | [South Korea](https://cryptomarkets.cc/exchanges/countries/south-korea) | 2 | Gate, WEEX |  |
 | [Indonesia](https://cryptomarkets.cc/exchanges/countries/indonesia) | 2 | Gate, Crypto.com |  |
-| [Thailand](https://cryptomarkets.cc/exchanges/countries/thailand) | 2 | Bitget, Gate |  |
 
 ## Which crypto exchanges have a MiCA licence, and which of them are open?
 
@@ -119,6 +119,14 @@ Looked for in the same register by name and website, and not found: Binance, MEX
 | Indonesia | [OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Whitelist-Penyelenggara-Perdagangan-Aset-Keuangan-Digital-Dan-Aset-Kripto-Berizin.aspx) | licensed or registered | Tokocrypto, Upbit |
 | Turkey | [SPK](https://spk.gov.tr/kurumlar/kripto-varlik-hizmet-saglayicilar/faaliyette-bulunanlar-listesi) | provisional list, not a licence yet | Binance, Bybit, Gate, KuCoin, MEXC, OKX, WhiteBIT |
 | South Africa | [FSCA](https://www.fsca.co.za/_api/cr3ad_regulatoryframes(d295cb5f-75f4-f111-84e9-7c1e523507c3)/cr3ad_document/$value) | licensed or registered | Bybit, VALR |
+| Kazakhstan | [AFSA](https://publicreg.myafsa.com/dasp/) | licensed or registered | Binance, Bybit, BigONE · others on it: ATAIX Eurasia |
+| Malaysia | [SC](https://www.sc.com.my/regulation/guidelines/recognizedmarkets/list-of-registered-digital-asset-exchanges) | licensed or registered | none of these 41 · others on it: HATA, Luno Malaysia, MX Global, SINEGY, Kinetic DAX |
+| Uzbekistan | [NAPP](https://napp.uz/en/pages/erlsp) | licensed or registered | none of these 41 · others on it: ASTERIUM, COINPAY, T-FIRM |
+| Georgia | [NBG](https://nbg.gov.ge/fm/%E1%83%A1%E1%83%90%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%AE%E1%83%93%E1%83%9D/vasps/%E1%83%A0%E1%83%94%E1%83%94%E1%83%A1%E1%83%A2%E1%83%A0%E1%83%98/vasps-eng-24-12-2026.xlsx) | licensed or registered | WhiteBIT, Bybit · others on it: Cryptal, Coinmania, Cryptomat, City Pay, Bitanica |
+| Argentina | [CNV](https://www.cnv.gov.ar/SitioWeb/Reportes/ListadoRegistrosPsav) | licensed or registered | Binance, Bybit, Coinbase, OKX, Kraken, Bitget · others on it: Ripio, Lemon Cash, SatoshiTango, Belo, Bitso |
+| Brazil | [BCB](https://www.bcb.gov.br/estabilidadefinanceira/autorizabc?modalAberto=spsavs-pedido-fase) | applications under review, no licence yet | OKX, Bybit, KuCoin, MEXC, Gate, Coinbase · others on it: Mercado Bitcoin, Foxbit, Nu Crypto, Ripio |
+| Nigeria | [SEC](https://sec.gov.ng/for-investors/keep-track-of-circulars/sec-nigeria-grants-approvals-to-digital-asset-exchanges-and-other-virtual-asset-service-providers/) | licensed or registered | none of these 41 · others on it: Quidax, Luno, BC Access |
+| Taiwan | [FSC](https://www.sfb.gov.tw/ch/home.jsp?id=1053&parentpath=0) | registered (anti-money-laundering rules) | none of these 41 · others on it: MaiCoin / MAX, BitoPro, HOYA BIT, XREX, TWEX |
 
 ## Files
 
